@@ -1,0 +1,43 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Machine-local models and caches
+/clip-feasibility/cache/
+.cache/
+*.onnx
+*.onnx_data
+*.safetensors
+
+# Temporary files and logs
+tmp/
+temp/
+*.tmp
+*.part
+*.log
+*.swp
+*~
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.aws/
+.codex/
+.agents/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

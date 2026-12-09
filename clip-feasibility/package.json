@@ -1,0 +1,20 @@
+{
+  "name": "clip-feasibility",
+  "version": "1.0.0",
+  "scripts": {
+    "benchmark": "node benchmark.mjs",
+    "samples": "node generate-samples.mjs",
+    "fetch-model": "node fetch-model.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "description": "",
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2"
+  },
+  "private": true,
+  "devDependencies": {
+    "sharp": "0.35.6"
+  }
+}

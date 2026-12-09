@@ -1,0 +1,25 @@
+{
+  "name": "launchiq",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test tests/workflow.test.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "start": "vite preview --host 127.0.0.1",
+    "catalogue": "node scripts/catalogue.mjs",
+    "setup": "npm ci && npm --prefix clip-feasibility ci && npm run model:fetch",
+    "model:fetch": "node clip-feasibility/fetch-model.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "description": "",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "lucide-react": "1.89.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vite": "8.4.2"
+  }
+}

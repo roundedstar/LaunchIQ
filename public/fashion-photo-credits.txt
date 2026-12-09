@@ -1,0 +1,49 @@
+LaunchIQ product image credits
+
+All 25 catalogue and example images are original AI-generated studio packshots created with the built-in ImageGen tool. The three approved samples are used for FD-EX1, EX-002 and EX-003. The attached fashion references guided the lighting, framing and material detail. The original reference photos and brand marks are absent from the catalogue assets.
+
+The reference direction uses single unbranded garments in square overhead compositions on matte warm-grey studio backgrounds, with broad soft upper-left lighting, natural contact shadows and visible fabric detail. The generated images were resized to 900 × 900 and encoded as JPEG for local delivery. All merchandise data is fictional.
+
+Shared generation prompt
+Use case: product-mockup. Generate a new, original photoreal premium fashion ecommerce catalogue image. The approved sample is a reference only for photography, backdrop, shadow, and framing; make the specified garment distinct. Exactly one front-facing garment laid flat, camera directly overhead, centered square crop with full silhouette and all extremities visible, consistent breathing room. Seamless matte warm light gray studio backdrop, soft broad upper-left light and restrained natural contact shadow, fabric weave and seams resolved, convincing tailoring and natural drape. No people, props, hangers, logos, lettering, borders, or panels.
+
+Garment prompts
+KN-101.jpg — Oatmeal marled flecked long sleeve crew sweater, wide round ribbed neckline, relaxed body and soft heathered yarn.
+KN-102.jpg — Soft white cotton pullover with full length sleeves, shallow crew neck, broad ribbed hem and smooth midweight knit body.
+KN-103.jpg — Slate grey cotton blend V-neck knit pullover, full length sleeves, ribbed cuffs, slim straight body.
+KN-104.jpg — Deep forest green fine knit sweater, long sleeves, high crew neckline and straight hem.
+KN-105.jpg — Warm caramel roll neck sweater, long sleeves and substantial ribbed hem, subtle natural yarn fibres.
+KN-106.jpg — Taupe boxy long-sleeved crewneck with pronounced vertical ribbed knit and neat cuffs.
+DN-201.jpg — Dark indigo high-rise straight-leg jeans, narrow straight hem, antique metal hardware, warm contrast stitching, light fading.
+DN-202.jpg — Pale washed blue high-waisted wide-leg cotton jeans, almost straight wide legs with evenly bleached denim and an intact full-length hem.
+DN-203.jpg — True black washed denim high-waisted five-pocket jeans, slim legs taper sharply at ankles, tonal stitching.
+DN-204.jpg — Mid-indigo bootcut flare jeans with faded thighs and a pronounced flare below the knee, full-length.
+PO-301.jpg — Muted olive green short-sleeved cotton piqué polo, classic folded collar, small button placket, straight relaxed cut.
+PO-302.jpg — Charcoal grey short-sleeved textured cotton polo, crisp knit collar and dark matte buttons, minimalist unbranded front.
+PO-303.jpg — True black short-sleeved cotton polo, short tonal placket, slightly narrower cut, fine piqué surface.
+SH-401.jpg — Light blue long-sleeved cotton dress shirt with pointed collar, button front and button cuffs, crisp subtle Oxford weave.
+SH-402.jpg — Airy white cotton popover shirt with split open neckline, full-length sleeves and relaxed cut, softly structured opaque fabric.
+SH-403.jpg — Short sleeve white cotton button-front camp shirt, clearly visible thin vertical blue stripes and a relaxed open collar.
+JK-501.jpg — Long navy hooded coat with front buttons, broad storm flap and practical pockets, smooth matte outerwear fabric, hood completely in frame.
+JK-502.jpg — Cropped black high-shine biker jacket with asymmetric metal zipper, low-key snap lapels and angled zip pockets. Natural creases and restrained leather sheen.
+JK-503.jpg — Stone beige technical zip-front jacket with tall stand collar, long sleeves and diagonal hand pockets, dry matte fabric.
+FD-101.jpg — Heritage ivory sleeveless vest, sharply defined deep V neck, decorative diamond cable and eyelet motifs, shorter body and broad rib hem. Clearly different from the reference crewneck.
+FD-102.jpg — Minimalist fine ivory fitted sleeveless knit top, high close crew neckline, narrow shoulders, clean straight hem, smooth fine gauge with faint vertical structure. Plain knit surface.
+FD-103.jpg — Contemporary ivory chunky rib knitted sleeveless vest with oversized rolled turtleneck, broad relaxed shoulders, longline body and ribbed hem, visibly substantial yarn.
+FD-EX1.jpg — Ivory sleeveless heritage cable-knit crew vest with alternating braids, seed-stitch panels and a broad ribbed hem.
+EX-002.jpg — Dark indigo high-rise wide-leg jeans with warm contrast stitching and clean five-pocket construction.
+EX-003.jpg — Ink-navy cotton piqué polo with a structured folded collar, dark two-button placket and neat short sleeves.
+
+Publication and attribution
+
+The bundled JPEGs and the catalogue imagery visible in the README screenshots
+are original ImageGen outputs. The three benchmark PNGs are programmatically
+generated fixtures. The external style references are not bundled. No external
+stock-photo attribution has been identified for the current set. Please retain
+the AI-generated disclosure when displaying the catalogue images.
+
+OpenAI's terms describe ownership of output as between the user and OpenAI and
+subject to applicable law. This notice does not grant an image reuse license or
+establish third-party rights clearance.
+https://openai.com/policies/row-terms-of-use/
+https://openai.com/policies/services-agreement/

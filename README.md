@@ -1,8 +1,16 @@
 # LaunchIQ
 
-**Making planning ready for products with no sales history.**
+**Can AI help fashion retailers forecast demand of a brand new product with no sales history?**
 
-Merchandise planners often have to estimate demand for a new style before it has sold a unit. Category and price help narrow the search for comparables, but products with identical attributes can differ in cut, texture and appearance. LaunchIQ brings product images, descriptions and commercial attributes into one workflow so planners can inspect comparable styles and see how their selection changes an eight-week forecast.
+Forecasting demand for new products is one of the most persistent challenges in fashion retail. With frequent collection launches and short product lifecycles, merchandise planners often rely on historical comparable products to estimate future demand.
+
+However, products that share the same commercial attributes can differ significantly in design, texture, silhouette and aesthetic — characteristics that traditional structured data may not fully capture.
+
+LaunchIQ explores how multimodal AI can bridge this gap. By combining visual embeddings, semantic understanding and commercial attributes, it identifies comparable historical products and translates their sales patterns into an initial demand forecast.
+
+Designed as a human-in-the-loop decision-support tool, LaunchIQ enables merchandise planners to evaluate comparable products, refine forecasts and make more informed buying and allocation decisions.
+
+The ambition is not simply to find products that look alike, but to understand which products sell alike.
 
 ## Product overview
 

@@ -1,6 +1,6 @@
 # LaunchIQ
 
-**Assortment planning for products with no sales history.**
+**Making planning ready for products with no sales history.**
 
 Merchandise planners often have to estimate demand for a new style before it has sold a unit. Category and price help narrow the search for comparables, but products with identical attributes can differ in cut, texture and appearance. LaunchIQ brings product images, descriptions and commercial attributes into one workflow so planners can inspect comparable styles and see how their selection changes an eight-week forecast.
 
